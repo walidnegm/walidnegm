@@ -19,7 +19,7 @@ Core engineering areas:
 - Specification-driven AI-assisted software engineering
 
 ### Conjecture — Agentic AI Assurance
-Private preview · public release planned
+[Conjecture-Assurance](https://github.com/Conjecture-Assurance) · Private preview · public release planned
 
 An agent-native framework for evaluating, testing, and assuring the behavior of AI systems.
 
@@ -28,6 +28,11 @@ An agent-native framework for evaluating, testing, and assuring the behavior of 
 - Trace-level invariants and contract validation
 - Regression testing and model replay
 - Execution budgets and operational safeguards
+
+### Conversation Control Plane — Open Source
+[conversation-control-plane](https://github.com/walidnegm/conversation-control-plane) · Public
+
+A DB-authoritative turn kernel for multi-agent AI: durable sessions, deterministic handoffs, grounded acts, and no double execution.
 
 ## Engineering & Research Interests
 
@@ -46,4 +51,4 @@ AI systems should be designed not only to demonstrate capability, but also to es
 
 ## Connect
 
-[LinkedIn](https://linkedin.com/in/walidnegm) | [Bot0](https://bot0.ai)
+[LinkedIn](https://linkedin.com/in/walidnegm) | [Bot0](https://bot0.ai) | [Conjecture-Assurance](https://github.com/Conjecture-Assurance) | [Conversation Control Plane](https://github.com/walidnegm/conversation-control-plane)
