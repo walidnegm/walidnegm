@@ -19,7 +19,7 @@ Core engineering areas:
 - Specification-driven AI-assisted software engineering
 
 ### Conjecture — Agentic AI Assurance
-[GitHub Repository](https://github.com/Conjecture-Assurance/conjecture) · Open Source · MIT
+Private preview · public release planned
 
 An agent-native framework for evaluating, testing, and assuring the behavior of AI systems.
 
@@ -46,4 +46,4 @@ AI systems should be designed not only to demonstrate capability, but also to es
 
 ## Connect
 
-[LinkedIn](https://linkedin.com/in/walidnegm) | [Bot0](https://bot0.ai) | [Conjecture](https://github.com/Conjecture-Assurance/conjecture)
+[LinkedIn](https://linkedin.com/in/walidnegm) | [Bot0](https://bot0.ai)
